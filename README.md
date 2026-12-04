@@ -67,3 +67,7 @@ As perguntas iniciais ficam em `Aplicativo/script.js`, no bloco `DEFAULT_QUESTIO
 As imagens usadas como base visual estão em `Referências/Design Claro` e `Referências/Design Escuro`.
 
 O PDF com a base das perguntas está em `Referências/PDF`.
+
+## Créditos, licenças e políticas
+
+Consulte [CREDITOS_E_DIREITOS.md](CREDITOS_E_DIREITOS.md) para créditos, autoria, termos dos recursos de terceiros e observações sobre direitos de uso.
